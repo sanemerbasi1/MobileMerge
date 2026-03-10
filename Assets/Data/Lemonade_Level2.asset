@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ba251b421c7844bd8b7c3c7dd37ac37, type: 3}
+  m_Name: Lemonade_Level2
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  typeID: CoolLime
+  itemSprite: {fileID: -2196035622865519434, guid: 67ac47b8408c04fb299436075a9b9cf3, type: 3}
+  level: 2
+  isProducer: 0
+  nextLevelData: {fileID: 11400000, guid: 2ecf9f097f5104923b32839d7bf66b3e, type: 2}
+  possibleSpawns: []

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ba251b421c7844bd8b7c3c7dd37ac37, type: 3}
+  m_Name: Producer
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  typeID: Producer
+  itemSprite: {fileID: -6611502759967541603, guid: c155d5f7aeaf44156a1890b4bb2c8fc3, type: 3}
+  level: 1
+  isProducer: 1
+  nextLevelData: {fileID: 0}
+  possibleSpawns:
+  - {fileID: 11400000, guid: cfdf275b513194119bbf829caa8c3c10, type: 2}
+  - {fileID: 11400000, guid: 979c25e7fd0a340f39ff043cd1878b99, type: 2}
+  - {fileID: 11400000, guid: e06a98dc90202400081eea27e8da9612, type: 2}
+  - {fileID: 11400000, guid: 5b2f395af46564d64bca98fa72f2dece, type: 2}

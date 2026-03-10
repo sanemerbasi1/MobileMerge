@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ba251b421c7844bd8b7c3c7dd37ac37, type: 3}
+  m_Name: Sandwich_Level4
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  typeID: Sandwich
+  itemSprite: {fileID: 2738577844032149819, guid: 8c3835d13052147edbf4f55146c72355, type: 3}
+  level: 4
+  isProducer: 0
+  nextLevelData: {fileID: 0}
+  possibleSpawns: []
